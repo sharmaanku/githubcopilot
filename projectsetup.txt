@@ -1,0 +1,99 @@
+A newly joined developer has been assigned to a legacy C++ application used for processing large-scale telemetry data in a manufacturing environment. The application contains multiple modules, external library dependencies, custom build scripts, and platform-specific configurations. The original development team is no longer available, and the existing documentation is outdated and incomplete.
+The developer’s task is to successfully set up the project in Microsoft Visual Studio on a Windows machine, resolve compilation and dependency issues, configure the required toolchains and build settings, and make the application run successfully in a local development environment within a limited onboarding timeline.
+ 
+TelemetryProcessingSystem/
+
+│
+
+├── build/
+
+│   ├── scripts/
+
+│   ├── cmake/
+
+│   └── output/
+
+│
+
+├── config/
+
+│   ├── appsettings/
+
+│   ├── logging/
+
+│   └── environments/
+
+│
+
+├── core/
+
+│   ├── include/
+
+│   ├── src/
+
+│   └── interfaces/
+
+│
+
+├── modules/
+
+│   ├── ingestion/
+
+│   ├── transformation/
+
+│   ├── analytics/
+
+│   └── exporter/
+
+│
+
+├── third_party/
+
+│   ├── boost/
+
+│   ├── protobuf/
+
+│   └── custom_sdk/
+
+│
+
+├── tests/
+
+│   ├── unit/
+
+│   ├── integration/
+
+│   └── mock_data/
+
+│
+
+├── tools/
+
+│   ├── diagnostics/
+
+│   └── performance/
+
+│
+
+├── docs/
+
+│   ├── architecture/
+
+│   └── api/
+
+│
+
+├── resources/
+
+│   ├── schemas/
+
+│   └── templates/
+
+│
+
+├── CMakeLists.txt
+
+├── README.md
+
+└── .gitignore
+ 
